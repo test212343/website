@@ -2,3 +2,12 @@
 n+k-1 choose k-1.
 Again, we can count this by stars and bars. The count is the same as placing n objects into k+1 gaps.
 Therefore, the count is n+k-1 choose k-1.
+# of solutions to a_1+a_2...a_k=n, when a_1 >=1:
+n+k-2 choose k-1.
+proof: The equation can be changed to a_1-1+...=n-1.
+let a_1-1=b.
+Since a_1>=1, b>=0. We count the solutions to b+a_2...=n-1, all a_i >=0. 
+Since b>=0 and b<=n-1 we can substitute back and get a_1>=1, and a_1<=n. The other a_i are <=n-1 because a_1>=1. 
+Therefore, the # is n+k-2 choose k-1.
+How do you count the # of strings of length of n having 0's and 1's without a 0 next to another 0?
+The count is the same as counting solutions to a_1+a_2...a_k=n-k with a_2...a_k-1 >=1. This has n-k+2 choose k-1 solutions. Doing this for all k until k-1>n-k+2 will give the answer.
