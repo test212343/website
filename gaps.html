@@ -1,0 +1,2 @@
+How do you count the # of strings of length of n having 0's and 1's without a 0 next to another 0?
+The count is the same as counting solutions to a_1+a_2...a_k=n-k with a_2...a_k-1 >=1. This has n-k+2 choose k-1 solutions. Doing this for all k until k-1>n-k+2 will give the answer.
