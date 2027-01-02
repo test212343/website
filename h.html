@@ -1,0 +1,13 @@
+Hensel's lemma:
+Let f(x) be a polynomial with integer coefficients and p be a prime number, r such f(r)=0 mod p, and f'(r) not equal to 0 mod p. 
+Then f(x)=0 mod p^n is solvable and x is equal to r mod p.
+So, f(x)=0 mod p^2 has an solution at r+tp and f(r)=0 mod p.
+proof:
+The taylor series of f(r+tp) at r is f(r)+f'(r)tp...
+Since f^n(x) is always an integer because it has integer coefficients and t is an integer, f^n(x)t is an integer.
+Taking this mod p^2 we get f(r+tp)=f(r)+f'(r)tp mod p^2.
+To solve this equation, let f(r)=ap.
+We get f(r+tp)=a+f'(r)t mod p.
+Prove f(r+tp)=0 mod p is solvable and has a unique solution:
+Because f'(r) is not 0 and p is a prime number gcd(f'(r),p)=1 so a+f'(r)t=0 mod p is solvable and has a unique solution.
+f(r+tp)=0 mod p will also make f(x)=0 mod p so it also has a unique solution and is solvable.
